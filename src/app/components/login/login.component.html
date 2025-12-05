@@ -1,0 +1,32 @@
+<div class="login-page">
+  <div class="login-card">
+    <div class="login-header">
+      <img src="https://framework-gb.cdn.gob.mx/landing/img/logoheader.svg" alt="Logo" class="logo" />
+      <h2>Iniciar Sesión</h2>
+      <p>Accede con tus credenciales institucionales</p>
+    </div>
+
+    <form (submit)="onLogin($event)" class="login-form">
+      <div class="input-group">
+        <i class="bi bi-person-fill"></i>
+        <input type="text" name="username" placeholder="Usuario" required />
+      </div>
+
+      <div class="input-group">
+        <i class="bi bi-lock-fill"></i>
+        <input type="password" name="password" placeholder="Contraseña" required />
+      </div>
+
+      <button type="submit" class="btn-login">Entrar</button>
+
+      <button type="button" class="btn-forgot" (click)="goToRecoverPassword()">
+        ¿Olvidaste tu contraseña?
+      </button>
+    </form>
+
+    <!-- 🔐 SOLO LOS ADMIN VEN EL BOTÓN REGISTRAR -->
+    <div class="extra-buttons" *ngIf="isAdmin()">
+      <button (click)="goToRegister()" class="btn-register">Registrarse</button>
+    </div>
+  </div>
+</div>

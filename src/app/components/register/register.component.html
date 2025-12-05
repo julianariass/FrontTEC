@@ -1,0 +1,36 @@
+<div class="register-page">
+  <div class="register-card">
+    <div class="register-header">
+      <img
+        src="https://framework-gb.cdn.gob.mx/landing/img/logoheader.svg"
+        alt="Logo"
+        class="logo"
+      />
+      <h2>Registrar Trabajo</h2>
+      <p>Completa los datos del trabajo para registrarlo.</p>
+    </div>
+
+    <form (submit)="onRegister($event)" class="register-form">
+      <div class="input-group">
+        <i class="bi bi-123"></i>
+        <input type="number" name="id_works" placeholder="ID Work" required />
+      </div>
+
+      <div class="input-group">
+        <i class="bi bi-person-badge"></i>
+        <input type="number" name="emp_id" placeholder="Empleado ID" required />
+      </div>
+
+      <div class="input-group">
+        <i class="bi bi-shop"></i>
+        <input type="number" name="store_id" placeholder="Store ID" required />
+      </div>
+
+      <button type="submit" class="btn-register">Registrar</button>
+    </form>
+
+    <div class="extra-buttons">
+      <button class="btn-back" routerLink="/list">← Ver Lista</button>
+    </div>
+  </div>
+</div>

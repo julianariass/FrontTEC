@@ -1,0 +1,125 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffffff, #ffffff);
+  font-family: "Inter", sans-serif;
+}
+
+.register-card {
+  background: #ffffff;
+  width: 400px;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-header .logo {
+  width: 90px;
+  margin-bottom: 1rem;
+}
+
+.register-header h2 {
+  margin: 0.5rem 0;
+  color: #8a1538;
+  font-weight: 900;
+}
+
+.register-header p {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.register-form {
+  margin-top: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  padding: 0.6rem 0.8rem;
+  background-color: #fafafa;
+  transition: all 0.3s;
+}
+
+.input-group i {
+  color: #8a1538;
+  font-size: 1.2rem;
+  margin-right: 0.6rem;
+}
+
+.input-group:focus-within {
+  border-color: #8a1538;
+  box-shadow: 0 0 8px rgba(138, 21, 56, 0.3);
+}
+
+input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 1rem;
+  background: transparent;
+}
+
+.btn-register {
+  width: 100%;
+  background: #1d5de6;
+  color: #fff;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+  background: #044eb6;
+  transform: scale(1.03);
+}
+
+.extra-buttons {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.btn-back {
+  background: #ccc;
+  color: #222;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-back:hover {
+  background: #bbb;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    width: 90%;
+    padding: 2rem;
+  }
+}

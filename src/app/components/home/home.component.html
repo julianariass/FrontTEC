@@ -1,0 +1,46 @@
+<!-- HEADER GOBIERNO -->
+<header class="gov-header">
+  <div class="top-bar">
+    <div class="logos">
+      <img src="https://framework-gb.cdn.gob.mx/landing/img/logoheader.svg" alt="Gobierno de México" class="logo-gob" />
+      <!--<img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/SEP_Logo_2019.svg" alt="SEP" class="logo-sep" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/Logo_TecNM_2014.svg" alt="TecNM" class="logo-tecnm" />-->
+    </div>
+
+    <div class="menu-toggle" (click)="toggleMenu()">
+      <i class="bi bi-list"></i>
+    </div>
+
+    <nav class="main-nav" [class.active]="menuOpen">
+      <input type="text" placeholder="Buscar..." class="search-input" />
+
+      <ul>
+        <!-- 🔹 Cambiamos los href por routerLink -->
+        <li><a routerLink="/home">Home</a></li>
+        <li><a routerLink="/register">Register</a></li>
+        <li><a routerLink="/list-works">List Works</a></li>
+        <li><a routerLink="/login">Login</a></li>
+      </ul>
+
+      <!--<div class="nav-actions">
+        <button>Trámites</button>
+        <button>Gobierno</button>
+      </div>-->
+
+    </nav>
+  </div>
+</header>
+
+<!-- COMUNICACIÓN -->
+<section class="comunicacion">
+  <h2>Comunicación</h2>
+  <div class="cards">
+    <div class="card" *ngFor="let noticia of noticias">
+      <img [src]="noticia.imagen" alt="Noticia">
+      <div class="card-body">
+        <h3>{{ noticia.titulo }}</h3>
+        <p>{{ noticia.descripcion }}</p>
+      </div>
+    </div>
+  </div>
+</section>
